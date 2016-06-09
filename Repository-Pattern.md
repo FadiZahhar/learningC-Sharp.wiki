@@ -1,0 +1,4 @@
+#What is repository pattern
+A Microsoft MSDN website, it describes a repository pattern as separating business logic from interactions with the underlying data sources. In short, using a repository allows programmers to create an abstraction between an application and its data layer. In a lot of programs the business logic will need to access data from databases, web services, or some other data storage.
+
+The problem is, is directly accessing the data can cause issues like duplicated code, programming errors, or coupling code. Making it difficult to test. In order to avoid these, developers use the repository pattern. This helps facilitate unit testing and it improves the code's maintainability.
