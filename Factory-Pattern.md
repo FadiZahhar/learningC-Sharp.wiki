@@ -1,0 +1,6 @@
+#What is Factory Pattern
+Factory method lets a class defer instantiation to subclasses. So, what does that really mean? This pattern is simply about requesting objects that are created behind the scenes and having the correct type of the object returned to you. We're going to create an example of a program for a credit union that returns savings account information, depending on the account number passed in, so it returns the correct type of savings account.
+
+But let's first look at the factory method class diagram. We have a product. The product defines the interface of objects the factory method creates. For our example that we're going to do, it's going to be an iSavings account. It's going to be an abstraction of an interface. Right below it is the concrete product and that implements the product interface. For us, it's going to be city savings account and national savings account. Next to product we have another abstraction, creator.
+
+The creator declares the factory method, which returns an object of type product. For us, that's going to be our factory and we're going to be calling that iCredit Union Factory. Right below that is the concrete creator and that overrides the factory method to return an instance of a concrete product. For us, it's going to be a savings account factory. Now without any further ado let's go on and write some code.
